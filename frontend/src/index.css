@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --paper: #f4efe6;
+  --panel: #fffdfa;
+  --line: #e7ddd0;
+  --ink: #1d2736;
+  --muted: #5f6b7a;
+  --accent: #b55b35;
+  --accent-soft: #f5dfcf;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(245, 223, 207, 0.9), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(226, 233, 244, 0.85), transparent 30%),
+    var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.editor-shell .ql-toolbar {
+  border: 1px solid var(--line);
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  background: rgba(255, 253, 250, 0.95);
+}
+
+.editor-shell .ql-container {
+  min-height: 560px;
+  border: 1px solid var(--line);
+  border-top: 0;
+  border-bottom-left-radius: 18px;
+  border-bottom-right-radius: 18px;
+  background: var(--panel);
+  font-size: 1.05rem;
+}
+
+.editor-shell .ql-editor {
+  min-height: 560px;
+  line-height: 1.8;
+  font-family: "Palatino Linotype", Georgia, serif;
+}
+
+.editor-shell .ql-editor h1,
+.editor-shell .ql-editor h2,
+.editor-shell .ql-editor h3 {
+  color: #182130;
+  font-family: "Book Antiqua", Georgia, serif;
+}
+
+.editor-shell .ql-editor p {
+  color: var(--ink);
+}
